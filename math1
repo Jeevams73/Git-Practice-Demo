@@ -1,0 +1,10 @@
+#!/usr/bin/env python3
+
+# Simple math program: add two numbers
+
+num1 = float(input("Enter first number: "))
+num2 = float(input("Enter second number: "))
+
+result = num1 + num2
+
+print("The sum is:", result)
